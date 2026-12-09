@@ -1,0 +1,28 @@
+
+# Data processing
+numpy
+pandas
+
+# Machine Learning
+scikit-learn
+catboost
+
+# Data validation
+pandera
+
+# Model interpretability
+shap
+
+# Model visualization
+yellowbrick
+matplotlib
+seaborn
+
+# Interactive application
+shiny
+
+# Testing
+pytest
+
+# Configuration and utilities
+joblib
