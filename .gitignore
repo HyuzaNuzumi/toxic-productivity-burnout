@@ -1,0 +1,65 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+token.json
+secrets/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE and editor
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Local datasets
+data/
+datasets/
+*.csv
+*.parquet
+*.xlsx
+*.xls
+
+# Model and experiment artifacts
+artifacts/
+models/
+explainers/
+*.cbm
+*.pkl
+*.joblib
+
+# Experiment outputs
+mlruns/
+outputs/
+reports/generated/
+
+# Google Colab
+drive/
