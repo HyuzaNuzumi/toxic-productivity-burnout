@@ -1,0 +1,10 @@
+
+{
+  "project": "toxic-productivity-burnout",
+  "schema_version": "0.1.0",
+  "target": null,
+  "task_type": "multiclass_classification",
+  "features": [],
+  "feature_order": [],
+  "notes": "Feature definitions will be finalized after dataset selection and data understanding."
+}

@@ -1,0 +1,37 @@
+[1mdiff --git a/.gitignore b/.gitignore[m
+[1mindex cee9486..583b89d 100644[m
+[1m--- a/.gitignore[m
+[1m+++ b/.gitignore[m
+[36m@@ -1,4 +1,3 @@[m
+[31m-[m
+ # Python cache[m
+ __pycache__/[m
+ *.py[cod][m
+[1mdiff --git a/README.md b/README.md[m
+[1mindex d3a2b42..b9acf05 100644[m
+[1m--- a/README.md[m
+[1m+++ b/README.md[m
+[36m@@ -65,7 +65,7 @@[m [mThe project follows a modular architecture:[m
+ Clone the repository:[m
+ [m
+ ```bash[m
+[31m-git clone https://github.com/YOUR_USERNAME/toxic-productivity-burnout.git[m
+[32m+[m[32mgit clone https://github.com/HyuzaNuzumi/toxic-productivity-burnout.git[m
+ cd toxic-productivity-burnout[m
+ ```[m
+ [m
+[1mdiff --git a/configs/feature_schema.json b/configs/feature_schema.json[m
+[1mindex e69de29..8f3fe13 100644[m
+[1m--- a/configs/feature_schema.json[m
+[1m+++ b/configs/feature_schema.json[m
+[36m@@ -0,0 +1,10 @@[m
+[32m+[m
+[32m+[m[32m{[m
+[32m+[m[32m  "project": "toxic-productivity-burnout",[m
+[32m+[m[32m  "schema_version": "0.1.0",[m
+[32m+[m[32m  "target": null,[m
+[32m+[m[32m  "task_type": "multiclass_classification",[m
+[32m+[m[32m  "features": [],[m
+[32m+[m[32m  "feature_order": [],[m
+[32m+[m[32m  "notes": "Feature definitions will be finalized after dataset selection and data understanding."[m
+[32m+[m[32m}[m

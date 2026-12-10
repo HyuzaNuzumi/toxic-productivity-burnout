@@ -65,7 +65,7 @@ The project follows a modular architecture:
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/toxic-productivity-burnout.git
+git clone https://github.com/HyuzaNuzumi/toxic-productivity-burnout.git
 cd toxic-productivity-burnout
 ```
 
